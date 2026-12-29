@@ -115,7 +115,15 @@ footer{background:var(--ink);color:#c9cfd2;padding:30px 0 90px;font-size:.95rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли красить прямо по ржавчине?", "acceptedAnswer": {"@type": "Answer", "text": "Да, по налёту ржавчины толщиной до 100 микрон. Рыхлую и отстающую ржавчину сначала сбейте до состояния налёта, уберите пыль и обезжирьте металл, иначе краска отвалится вместе с ней."}}, {"@type": "Question", "name": "Что значит «3 в 1»?", "acceptedAnswer": {"@type": "Answer", "text": "Один материал делает три дела: преобразует ржавчину, грунтует металл и служит финишной эмалью. Отдельные преобразователь и грунтовка не нужны."}}, {"@type": "Question", "name": "Можно ли красить зимой?", "acceptedAnswer": {"@type": "Answer", "text": "Да, при температуре до −15 °C. Металл должен быть сухим, без льда и инея. На холоде слои сохнут дольше, чем указанные 30 минут при +20 °C."}}, {"@type": "Question", "name": "На какую площадь хватит ведра 25 кг?", "acceptedAnswer": {"@type": "Answer", "text": "Расход на слой 0,2–0,22 кг/м² в зависимости от цвета. Ведра хватает примерно на 56–62 м² в два слоя или на 38–41 м² в три слоя."}}, {"@type": "Question", "name": "Чем разбавить грунт-эмаль?", "acceptedAnswer": {"@type": "Answer", "text": "Толуолом или ксилолом. Уайт-спирит и воду не добавляйте."}}, {"@type": "Question", "name": "Какие есть цвета?", "acceptedAnswer": {"@type": "Answer", "text": "Изготовим эмаль в любом цвете. Назовите в запросе номер по каталогу, например RAL, или пришлите фото образца."}}, {"@type": "Question", "name": "Выдержит ли покрытие нагрев?", "acceptedAnswer": {"@type": "Answer", "text": "Да, до +200 °C. Для печей, мангалов и глушителей, где бывает жарче, нужна специальная термостойкая эмаль."}}, {"@type": "Question", "name": "Подойдёт ли для оцинковки и алюминия?", "acceptedAnswer": {"@type": "Answer", "text": "Эмаль рассчитана на чёрный металл, чистый и с ржавчиной. Для оцинковки и алюминия напишите нам, подскажем подходящий материал."}}, {"@type": "Question", "name": "Сколько стоит и как получить?", "acceptedAnswer": {"@type": "Answer", "text": "Цена зависит от количества и цвета. Отправьте запрос в WhatsApp: назовём цену, проверим наличие и согласуем доставку или самовывоз из Санкт-Петербурга."}}]}</script>
-
+<!-- Yandex.Metrika counter -->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=116249618','ym');
+ym(116249618,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:"dataLayer",referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -236,6 +244,8 @@ document.querySelectorAll('.wa').forEach(a=>['pointerdown','click'].forEach(e=>a
  a.href='https://wa.me/'+['7953','370','1179'].join('')+'?text='+encodeURIComponent(text);
 })));
 
+document.querySelectorAll('.wa').forEach(a=>a.addEventListener('click',()=>window.ym?.(116249618,'reachGoal','whatsapp')));
+
 /* расчёт расхода */
 const plural=(n,a,b,c)=>n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<12||n%100>14)?b:c;
 function calc(){
@@ -295,5 +305,6 @@ hero.addEventListener('pointerdown',e=>{last=at(e);dab(last.x,last.y,34)});
 setup();new ResizeObserver(setup).observe(hero);
 })();
 </script>
+<noscript><div><img src="https://mc.yandex.ru/watch/116249618" style="position:absolute;left:-9999px" alt=""></div></noscript>
 </body>
 </html>
